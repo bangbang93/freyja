@@ -56,7 +56,7 @@ importers:
         version: 2.3.2(vue@3.5.30(typescript@5.9.3))
       '@vitejs/plugin-vue':
         specifier: ^6.0.5
-        version: 6.0.5(vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0))(vue@3.5.30(typescript@5.9.3))
+        version: 6.0.5(vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.51.4))(vue@3.5.30(typescript@5.9.3))
       element-plus:
         specifier: ^2.13.5
         version: 2.13.5(typescript@5.9.3)(vue@3.5.30(typescript@5.9.3))
@@ -74,7 +74,7 @@ importers:
         version: 3.0.2
       vite:
         specifier: ^7.3.6
-        version: 7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)
+        version: 7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.51.4)
       vue:
         specifier: ^3.5.30
         version: 3.5.30(typescript@5.9.3)
@@ -96,7 +96,7 @@ importers:
     dependencies:
       vite:
         specifier: ^7.3.6
-        version: 7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)
+        version: 7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.51.4)
 
   packages/home:
     dependencies:
@@ -111,7 +111,7 @@ importers:
         version: 6.3.1
       '@vitejs/plugin-vue':
         specifier: ^6.0.5
-        version: 6.0.5(vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0))(vue@3.5.46(typescript@5.9.3))
+        version: 6.0.5(vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.51.4))(vue@3.5.46(typescript@5.9.3))
       '@vue/server-renderer':
         specifier: ^3.5.46
         version: 3.5.46
@@ -162,7 +162,7 @@ importers:
         version: 4.41.0
       vike:
         specifier: ^0.4.255
-        version: 0.4.255(supports-color@8.1.1)(vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0))
+        version: 0.4.255(supports-color@8.1.1)(vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.51.4))
       vite-plugin-prismjs:
         specifier: ^0.0.11
         version: 0.0.11(prismjs@1.30.0)(supports-color@8.1.1)
@@ -199,7 +199,7 @@ importers:
         version: 0.7.2(rollup@4.59.0)
       vite:
         specifier: ^7.3.6
-        version: 7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)
+        version: 7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.51.4)
       vue-tsc:
         specifier: ^3.2.5
         version: 3.2.5(typescript@5.9.3)
@@ -331,7 +331,7 @@ importers:
         version: 3.8.3(@types/node@18.19.130)
       vike:
         specifier: ^0.4.255
-        version: 0.4.255(supports-color@8.1.1)(vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0))
+        version: 0.4.255(supports-color@8.1.1)(vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.51.4))
     devDependencies:
       '@nestjs/cli':
         specifier: ^11.0.24
@@ -389,7 +389,7 @@ importers:
         version: 2.5.7
       vite:
         specifier: ^7.3.6
-        version: 7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)
+        version: 7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.51.4)
 
 packages:
 
@@ -4272,8 +4272,8 @@ packages:
       uglify-js:
         optional: true
 
-  terser@5.46.0:
-    resolution: {integrity: sha512-jTwoImyr/QbOWFFso3YoU3ik0jBBDJ6JTOQiy/J2YxVJdZCc+5u7skhNwiOR3FQIygFqVUPHl7qbbxtjW2K3Qg==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -6082,16 +6082,16 @@ snapshots:
       '@typescript-eslint/types': 8.57.0
       eslint-visitor-keys: 5.0.1
 
-  '@vitejs/plugin-vue@6.0.5(vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0))(vue@3.5.30(typescript@5.9.3))':
+  '@vitejs/plugin-vue@6.0.5(vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.51.4))(vue@3.5.30(typescript@5.9.3))':
     dependencies:
       '@rolldown/pluginutils': 1.0.0-rc.2
-      vite: 7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)
+      vite: 7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.51.4)
       vue: 3.5.30(typescript@5.9.3)
 
-  '@vitejs/plugin-vue@6.0.5(vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0))(vue@3.5.46(typescript@5.9.3))':
+  '@vitejs/plugin-vue@6.0.5(vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.51.4))(vue@3.5.46(typescript@5.9.3))':
     dependencies:
       '@rolldown/pluginutils': 1.0.0-rc.2
-      vite: 7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)
+      vite: 7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.51.4)
       vue: 3.5.46(typescript@5.9.3)
 
   '@volar/language-core@2.4.28':
@@ -8573,12 +8573,12 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.3.3
-      terser: 5.46.0
+      terser: 5.51.4
       webpack: 5.106.2(esbuild@0.28.1)
     optionalDependencies:
       esbuild: 0.28.1
 
-  terser@5.46.0:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.11
       acorn: 8.16.0
@@ -8742,7 +8742,7 @@ snapshots:
       core-util-is: 1.0.2
       extsprintf: 1.4.1
 
-  vike@0.4.255(supports-color@8.1.1)(vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)):
+  vike@0.4.255(supports-color@8.1.1)(vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.51.4)):
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       '@babel/types': 7.29.8
@@ -8761,7 +8761,7 @@ snapshots:
       source-map-support: 0.5.21
       tinyglobby: 0.2.17
     optionalDependencies:
-      vite: 7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)
+      vite: 7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.51.4)
     transitivePeerDependencies:
       - supports-color
 
@@ -8773,7 +8773,7 @@ snapshots:
       - prismjs
       - supports-color
 
-  vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0):
+  vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.51.4):
     dependencies:
       esbuild: 0.28.2
       fdir: 6.5.0(picomatch@4.0.5)
@@ -8786,7 +8786,7 @@ snapshots:
       fsevents: 2.3.3
       jiti: 2.6.1
       sass: 1.98.0
-      terser: 5.46.0
+      terser: 5.51.4
 
   vscode-uri@3.1.0: {}
 
