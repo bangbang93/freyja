@@ -56,7 +56,7 @@ importers:
         version: 2.3.2(vue@3.5.30(typescript@5.9.3))
       '@vitejs/plugin-vue':
         specifier: ^6.0.5
-        version: 6.0.5(vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0))(vue@3.5.30(typescript@5.9.3))
+        version: 6.0.5(vite@7.3.8(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0))(vue@3.5.30(typescript@5.9.3))
       element-plus:
         specifier: ^2.13.5
         version: 2.13.5(typescript@5.9.3)(vue@3.5.30(typescript@5.9.3))
@@ -73,8 +73,8 @@ importers:
         specifier: ^3.0.2
         version: 3.0.2
       vite:
-        specifier: ^7.3.6
-        version: 7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)
+        specifier: ^7.3.8
+        version: 7.3.8(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)
       vue:
         specifier: ^3.5.30
         version: 3.5.30(typescript@5.9.3)
@@ -95,8 +95,8 @@ importers:
   packages/api:
     dependencies:
       vite:
-        specifier: ^7.3.6
-        version: 7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)
+        specifier: ^7.3.8
+        version: 7.3.8(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)
 
   packages/home:
     dependencies:
@@ -111,7 +111,7 @@ importers:
         version: 6.3.1
       '@vitejs/plugin-vue':
         specifier: ^6.0.5
-        version: 6.0.5(vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0))(vue@3.5.46(typescript@5.9.3))
+        version: 6.0.5(vite@7.3.8(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0))(vue@3.5.46(typescript@5.9.3))
       '@vue/server-renderer':
         specifier: ^3.5.46
         version: 3.5.46
@@ -162,7 +162,7 @@ importers:
         version: 4.41.0
       vike:
         specifier: ^0.4.255
-        version: 0.4.255(supports-color@8.1.1)(vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0))
+        version: 0.4.255(supports-color@8.1.1)(vite@7.3.8(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0))
       vite-plugin-prismjs:
         specifier: ^0.0.11
         version: 0.0.11(prismjs@1.30.0)(supports-color@8.1.1)
@@ -198,8 +198,8 @@ importers:
         specifier: ^0.7.2
         version: 0.7.2(rollup@4.59.0)
       vite:
-        specifier: ^7.3.6
-        version: 7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)
+        specifier: ^7.3.8
+        version: 7.3.8(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)
       vue-tsc:
         specifier: ^3.2.5
         version: 3.2.5(typescript@5.9.3)
@@ -331,7 +331,7 @@ importers:
         version: 3.8.3(@types/node@18.19.130)
       vike:
         specifier: ^0.4.255
-        version: 0.4.255(supports-color@8.1.1)(vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0))
+        version: 0.4.255(supports-color@8.1.1)(vite@7.3.8(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0))
     devDependencies:
       '@nestjs/cli':
         specifier: ^11.0.24
@@ -388,8 +388,8 @@ importers:
         specifier: ^2.5.7
         version: 2.5.7
       vite:
-        specifier: ^7.3.6
-        version: 7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)
+        specifier: ^7.3.8
+        version: 7.3.8(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)
 
 packages:
 
@@ -2993,6 +2993,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   glob@6.0.4:
     resolution: {integrity: sha512-MKZeRNyYZAVVVG1oZeLaWie1uweH40m9AZwIwxyPbTSX4hHrVYSzLg0Ro5Z5R7XKkIX+Cc6oD1rqeDJnwsB8/A==}
@@ -3607,11 +3608,6 @@ packages:
   nan@2.25.0:
     resolution: {integrity: sha512-0M90Ag7Xn5KMLLZ7zliPWP3rT90P6PN+IzVFS0VqmnPktBk3700xUVv8Ikm9EUaUE5SDWdp/BIxdENzVznpm1g==}
 
-  nanoid@3.3.18:
-    resolution: {integrity: sha512-DTg4MJbGMWkfi6VZFdNt2/caMbQy4Ou+Op/hJQvGEWcnVfoA1QA+xzRKAzw9jD6+GVOOeYr/mIcuDSdug6F6+w==}
-    engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
-    hasBin: true
-
   nanoid@3.3.20:
     resolution: {integrity: sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==}
     engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
@@ -3857,10 +3853,6 @@ packages:
   postcss-selector-parser@7.1.6:
     resolution: {integrity: sha512-7qASPzhKF2l2KLboRZux8CCTRMdGiV08vWmyKzPz22qZ7ZjQBOeY7rNzNoCLSUiftJ7HUq0GERHmxw/t0dCdMw==}
     engines: {node: '>=4'}
-
-  postcss@8.5.23:
-    resolution: {integrity: sha512-g50586zr4bZmwFiTlflMu8E0bDTb5I5gertgwAKmsdUlTQIhZtunzUlD1WSzwcVWPoAVpsrA6vlfCD7oXvRwgg==}
-    engines: {node: ^10 || ^12 || >=14}
 
   postcss@8.5.33:
     resolution: {integrity: sha512-RVHEU9/Pp1Fnjr/MpAJsZoADukCKhfIi15OunEYiGktIkYLkPVvC1sioWolGDS7XByMTx9m/IGbro0Js13zhnQ==}
@@ -4462,8 +4454,8 @@ packages:
     resolution: {integrity: sha512-20NBQxg/zH+3FTrlU6BQTob720xkuXNYtrx7psAQ4E6pMcRDeLEK77QU9kXURU587+f2To7ASH1JVTGbXVV/vQ==}
     engines: {node: '>=12.0.0'}
 
-  vite@7.3.6:
-    resolution: {integrity: sha512-4XP60spRGjSZFf1qYH+dJIkK2znL3zQfl9KkOV9MkkRR/3Dls0dxaBsQPTloEc5BLXWPL9vsOxopxyKoMmDueg==}
+  vite@7.3.8:
+    resolution: {integrity: sha512-3tTi78MAKhVk9h+YZVXMQ8POmneJuE97QUPAWtJghHzhH7BAyiqQOC2KZh1DWOsu/USB2cRXhznPByaabvYXfw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -6082,16 +6074,16 @@ snapshots:
       '@typescript-eslint/types': 8.57.0
       eslint-visitor-keys: 5.0.1
 
-  '@vitejs/plugin-vue@6.0.5(vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0))(vue@3.5.30(typescript@5.9.3))':
+  '@vitejs/plugin-vue@6.0.5(vite@7.3.8(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0))(vue@3.5.30(typescript@5.9.3))':
     dependencies:
       '@rolldown/pluginutils': 1.0.0-rc.2
-      vite: 7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)
+      vite: 7.3.8(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)
       vue: 3.5.30(typescript@5.9.3)
 
-  '@vitejs/plugin-vue@6.0.5(vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0))(vue@3.5.46(typescript@5.9.3))':
+  '@vitejs/plugin-vue@6.0.5(vite@7.3.8(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0))(vue@3.5.46(typescript@5.9.3))':
     dependencies:
       '@rolldown/pluginutils': 1.0.0-rc.2
-      vite: 7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)
+      vite: 7.3.8(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)
       vue: 3.5.46(typescript@5.9.3)
 
   '@volar/language-core@2.4.28':
@@ -6114,7 +6106,7 @@ snapshots:
       '@vue/shared': 3.5.30
       entities: 7.0.1
       estree-walker: 2.0.2
-      source-map-js: 1.2.2
+      source-map-js: 1.2.4
 
   '@vue/compiler-core@3.5.46':
     dependencies:
@@ -6143,7 +6135,7 @@ snapshots:
       '@vue/shared': 3.5.30
       estree-walker: 2.0.2
       magic-string: 0.30.21
-      postcss: 8.5.23
+      postcss: 8.5.33
       source-map-js: 1.2.2
 
   '@vue/compiler-sfc@3.5.46':
@@ -7878,8 +7870,6 @@ snapshots:
 
   nan@2.25.0: {}
 
-  nanoid@3.3.18: {}
-
   nanoid@3.3.20: {}
 
   natural-compare@1.4.0: {}
@@ -8116,12 +8106,6 @@ snapshots:
     dependencies:
       cssesc: 3.0.0
       util-deprecate: 1.0.2
-
-  postcss@8.5.23:
-    dependencies:
-      nanoid: 3.3.18
-      picocolors: 1.1.1
-      source-map-js: 1.2.2
 
   postcss@8.5.33:
     dependencies:
@@ -8742,7 +8726,7 @@ snapshots:
       core-util-is: 1.0.2
       extsprintf: 1.4.1
 
-  vike@0.4.255(supports-color@8.1.1)(vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)):
+  vike@0.4.255(supports-color@8.1.1)(vite@7.3.8(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)):
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       '@babel/types': 7.29.8
@@ -8761,7 +8745,7 @@ snapshots:
       source-map-support: 0.5.21
       tinyglobby: 0.2.17
     optionalDependencies:
-      vite: 7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)
+      vite: 7.3.8(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -8773,12 +8757,12 @@ snapshots:
       - prismjs
       - supports-color
 
-  vite@7.3.6(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0):
+  vite@7.3.8(@types/node@18.19.130)(jiti@2.6.1)(sass@1.98.0)(terser@5.46.0):
     dependencies:
       esbuild: 0.28.2
       fdir: 6.5.0(picomatch@4.0.5)
       picomatch: 4.0.5
-      postcss: 8.5.23
+      postcss: 8.5.33
       rollup: 4.59.0
       tinyglobby: 0.2.17
     optionalDependencies:
